@@ -10,5 +10,5 @@ SIByL Renderer is an internal rendering module in SIByL Engine.
 
 
 **Materials Supported**
-- Lambertian 
-- Disney Principled BSDF
+- Lambertian: [Photometria, sive De mensura et gradibus luminus, colorum et umbrae](https://archive.org/details/lambertsphotome00lambgoog)
+- Disney Principled BSDF: [Physically Based Shading at Disney](https://media.disneyanimation.com/uploads/production/publication_asset/48/asset/s2012_pbs_disney_brdf_notes_v3.pdf)
