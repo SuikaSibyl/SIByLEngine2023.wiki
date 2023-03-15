@@ -7,6 +7,7 @@ SIByL Renderer is an internal rendering module in SIByL Engine.
 **Algorithm Implemented**
 - Unidirectional path tracing: [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
 - Bidirectional path tracing: [Chapter 10 - ROBUST MONTE CARLO METHODS FOR LIGHT TRANSPORT SIMULATION](https://graphics.stanford.edu/courses/cs348b-03/papers/veach-chapter10.pdf)
+- Multipixel Metroplis light transport: [Multiplexed Metropolis Light Transport - Toshiya Hachisuka](https://cs.uwaterloo.ca/~thachisu/mmlt.pdf)
 
 
 **Primitive Supported**
