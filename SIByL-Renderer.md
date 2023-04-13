@@ -5,9 +5,16 @@ SIByL Renderer is an internal rendering module in SIByL Engine.
 # Ray Tracing Module
 
 **Algorithm Implemented**
-- Unidirectional path tracing: [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
-- Bidirectional path tracing: [Chapter 10 - ROBUST MONTE CARLO METHODS FOR LIGHT TRANSPORT SIMULATION](https://graphics.stanford.edu/courses/cs348b-03/papers/veach-chapter10.pdf)
-- Multipixel Metroplis light transport: [Multiplexed Metropolis Light Transport - Toshiya Hachisuka](https://cs.uwaterloo.ca/~thachisu/mmlt.pdf)
+- Light Transport Algorithms
+  - Unidirectional path tracing: [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
+  - Bidirectional path tracing: [Chapter 10 - ROBUST MONTE CARLO METHODS FOR LIGHT TRANSPORT SIMULATION](https://graphics.stanford.edu/courses/cs348b-03/papers/veach-chapter10.pdf)
+  - Multipixel Metroplis light transport: [Multiplexed Metropolis Light Transport - Toshiya Hachisuka](https://cs.uwaterloo.ca/~thachisu/mmlt.pdf)
+- Realtime Denoiser
+  - Local Frequency Analysis Based Approaches [[summary](https://suikasibyl.github.io/CSE274-RealtimeDenoiser-WebPage/)] (*legacy*)
+    - AAF Softshadow: [Axis-Aligned Filtering for Interactive Sampled Soft Shadows](http://graphics.berkeley.edu/papers/UdayMehta-AAF-2012-12/)
+    - AAF Global Illumination: [Axis-Aligned Filtering for Interactive Physically-Based Diffuse Indirect Lighting](https://cseweb.ucsd.edu/~ravir/filtering_GI_final.pdf)
+    - MAAF Combined Effects: [Multiple Axis-Aligned Filters for Rendering of Combined
+Distribution Effects](https://cseweb.ucsd.edu/~ravir/paper_maaf.pdf)
 
 
 **Primitive Supported**
