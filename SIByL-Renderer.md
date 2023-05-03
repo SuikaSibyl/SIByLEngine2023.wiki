@@ -2,6 +2,11 @@ SIByL Renderer is an internal rendering module in SIByL Engine.
 
 # Rasterizer Module
 
+- **Shadows**
+  - Shadow Maps
+  - Cascade  Shadow Maps
+  - Percentage-Closer Filtering
+
 # Ray Tracing Module
 
 ## Algorithm Implemented
