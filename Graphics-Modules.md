@@ -1,5 +1,13 @@
-# Vulkan Backend
+# Vulkan Backend Only
 
+Only the [Vulkan](https://www.vulkan.org/) backend is supported for ``SIByL::RHI`` for now and (most likely) for ever.
+
+It may sound exciting to have multiple backends for RHI, and I actually tried to do that previously in [SIByL2021](https://github.com/SuikaSibyl/SibylEngine2021), which is compatible with both OpenGL and DirectX12. And I just found it painful. As all these backends have their own logic, it is quite hard to unify them in RHI without any compromise. Trying to make DX12 works like OGL sounds stupid, but trying to make OGL works like DX12 is also a waste of time. Even if RHI is well designed, it is still painful when writing shaders, as some backend specific features must be dropped, or you have to write multiple shaders for different backend. So why bother?
+
+Both ``SIByL::RHI`` and ``SIByL::RDG`` are just tailored for Vulkan, considering how resources are arranged and how resource barrier works. ``SIByL`` wrapped the raw Vulkan three times: ``RHI``, ``GFX``, ``RDG``, to make things much easier to use:
+* ``RHI`` is a wrapper of raw vulkan resources with [WebGPU](https://www.w3.org/TR/webgpu/) style API. (e.g. Buffer, Texture... )
+* ``GFX`` is a wrapper of scene resources. (e.g. Lights, Meshes... )
+* ``RDG`` is a wrapper of pipeline resources and help with pipeline arrangement and automatically barrier insertion.
 
 # Shader Module Loading
 
