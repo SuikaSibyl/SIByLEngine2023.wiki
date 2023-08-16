@@ -20,5 +20,9 @@ Several light types are supported by ``SIByL``:
 - Area Light
   - ``Triangle Light``
   - ``Rectangle Light``
-  - ``Mesh Primitive Light``
+  - ``Mesh Primitive Light``: making all primitives in the mesh filter component be light sources.
+    - A special light type, making all primitives in the mesh filter component light sources.
+      It will create more than one light in the global light list if the mesh filter components
+      have more than one primitive. It is a practical way to unify the light sampling process as well as
+      adopt any many-light algorithm.
   - ``Environment Light``
