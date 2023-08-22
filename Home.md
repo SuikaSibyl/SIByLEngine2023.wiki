@@ -32,7 +32,7 @@ Welcome to the SIByLEngine2023 wiki!
   - ```ReSTIR DI (Direct Lighting)```
 
 ## Denoiser
-  - Realtime Local Frequency Analysis Based Approaches [[summary](https://suikasibyl.github.io/CSE274-RealtimeDenoiser-WebPage/)] (*legacy*)
+  - Realtime Local Frequency Analysis Based Approaches [[summary](https://suikasibyl.github.io/CSE274-RealtimeDenoiser-WebPage/)] 
     - ```AAF Softshadow```: [Axis-Aligned Filtering for Interactive Sampled Soft Shadows](http://graphics.berkeley.edu/papers/UdayMehta-AAF-2012-12/)
     - ```AAF Global Illumination```: [Axis-Aligned Filtering for Interactive Physically-Based Diffuse Indirect Lighting](https://cseweb.ucsd.edu/~ravir/filtering_GI_final.pdf)
     - ```MAAF Combined Effects```: [Multiple Axis-Aligned Filters for Rendering of Combined
