@@ -12,6 +12,8 @@
   <em>Visualization of VPLs in a direct illumination (1-bounce) case.</em>
 </p>
 
+> Alexander Keller. 1997. Instant radiosity. In Proceedings of the 24th annual conference on Computer graphics and interactive techniques (SIGGRAPH '97). ACM Press/Addison-Wesley Publishing Co., USA, 49–56. https://doi.org/10.1145/258734.258769
+
 # SLC | Stochastic Lightcuts
 
 `SLC Addon` implements a real-time version of the stochastic lightcuts technique. The implementation is adapted from [Daqi's source code](https://github.com/DQLin/RealTimeStochasticLightcuts).
