@@ -26,5 +26,5 @@
 > Cem Yuksel. 2022. Stochastic lightcuts. In Proceedings of the Conference on High-Performance Graphics (HPG '19). Eurographics Association, Goslar, DEU, 27–32. https://doi.org/10.2312/hpg.20191192
 
 
-# ReSTIR GI
+# RestirGI | ReSTIR GI
 
