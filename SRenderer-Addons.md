@@ -7,8 +7,7 @@
 
 > Alexander Keller. 1997. Instant radiosity. In Proceedings of the 24th annual conference on Computer graphics and interactive techniques (SIGGRAPH '97). ACM Press/Addison-Wesley Publishing Co., USA, 49–56. https://doi.org/10.1145/258734.258769
 <p align="center">
-  <img src="https://imagehost-suikasibyl-us.oss-us-west-1.aliyuncs.com/img/di4vpl.png" width="480">
-  <img src="https://imagehost-suikasibyl-us.oss-us-west-1.aliyuncs.com/img/vpl.png" width="480">
+  <img src="https://imagehost-suikasibyl-us.oss-us-west-1.aliyuncs.com/img/vpl.png" width="540">
   <br />
   <em>Visualization of VPLs in a direct illumination (1-bounce) case.</em>
 </p>
