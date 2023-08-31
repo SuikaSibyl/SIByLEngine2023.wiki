@@ -38,5 +38,28 @@
 </p>
 
 
-# RestirGI | ReSTIR GI
+# RestirGI | ReSTIR Global Illumination
 
+
+# A-SVGF| Adaptive Spatiotemporal Variance-Guided Filtering
+
+`ASVGF Addon` implements both SVGF and A-SVGF denoiser for path tracing.
+
+SVGF (Spatiotemporal Variance-Guided Filtering) is a path-tracing denoiser based on Edge-Avoiding À-Trous Wavelet filtering. Two main components are:
+1. Spatial reuse: by using an edge-avoiding filter with moment-guided filter size, it could preserve relative-high frequency details.
+2. Temporal reuse: by using the exponential moving average to accumulate multiple frame noisy results.
+
+A-SVGF is the follow-up work that tries to adaptively determine the parameter of the exponential moving average process, to trade off noise for lower temporal lag.
+
+**Dependency**: `VBuffer Addon`, `GBuffer Addon` *(for effectively inject correlated path for light change estimation, both VBuffer and GBuffer are need)*
+
+> Christoph Schied, Anton Kaplanyan, Chris Wyman, Anjul Patney, Chakravarty R. Alla Chaitanya, John Burgess, Shiqiu Liu, Carsten Dachsbacher, Aaron Lefohn, and Marco Salvi. 2017. Spatiotemporal variance-guided filtering: real-time reconstruction for path-traced global illumination. In Proceedings of High Performance Graphics (HPG '17). Association for Computing Machinery, New York, NY, USA, Article 2, 1–12. https://doi.org/10.1145/3105762.3105770
+>
+> Christoph Schied, Christoph Peters, and Carsten Dachsbacher. 2018. Gradient Estimation for Real-time Adaptive Temporal Filtering. Proc. ACM Comput. Graph. Interact. Tech. 1, 2, Article 24 (August 2018), 16 pages. https://doi.org/10.1145/3233301
+
+
+<p align="center">
+  <img src="https://imagehost-suikasibyl-us.oss-us-west-1.aliyuncs.com/img/asvgf-result.png" width="780">
+  <br />
+  <em>Comparison of 1 spp path tracing result, w and w/o A-SVGF postprocessing, and the ground truth.</em>
+</p>
