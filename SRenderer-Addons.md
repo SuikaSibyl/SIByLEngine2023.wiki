@@ -46,8 +46,8 @@
 `ASVGF Addon` implements both SVGF and A-SVGF denoiser for path tracing.
 
 SVGF (Spatiotemporal Variance-Guided Filtering) is a path-tracing denoiser based on Edge-Avoiding À-Trous Wavelet filtering. Two main components are:
-1. Spatial reuse: by using an edge-avoiding filter with moment-guided filter size, it could preserve relative-high frequency details.
-2. Temporal reuse: by using the exponential moving average to accumulate multiple frame noisy results.
+1. Spatial reuse: by using an edge-avoiding filter with moment-guided filter size.
+2. Temporal reuse: by using the exponential moving average to accumulate multiple frames.
 
 A-SVGF is the follow-up work that tries to adaptively determine the parameter of the exponential moving average process, to trade off noise for lower temporal lag.
 
