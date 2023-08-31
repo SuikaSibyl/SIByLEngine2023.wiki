@@ -51,6 +51,16 @@ SVGF (Spatiotemporal Variance-Guided Filtering) is a path-tracing denoiser based
 
 A-SVGF is the follow-up work that tries to adaptively determine the parameter of the exponential moving average process, to trade off noise for lower temporal lag.
 
+The A-SVGF-specific passes. These can be dropped the an adaptive exponential moving average is not required.
+- `Prelude Pass`: Prelude pass provides temporal hold resources for RDG.
+- `Gradient Reprojection Pass`: Injecting some pixels from the previous frame for light change detection.
+- `Gradient Image Pass`: Create the temporal gradient for guiding temporal accumulation.
+- `Gradient Atrous Pass`: Filter the temporal gradient by simple À-Trous filter.
+
+The SVGF core passes (also shared by A-SVGF of course):
+- `Temporal Pass`: The temporal accumulation of color and moments.
+- `Atrous Pass`: The spatial filtering of the color and moments.
+
 **Dependency**: `VBuffer Addon`, `GBuffer Addon` *(for effectively inject correlated path for light change estimation, both VBuffer and GBuffer are need)*
 
 > Christoph Schied, Anton Kaplanyan, Chris Wyman, Anjul Patney, Chakravarty R. Alla Chaitanya, John Burgess, Shiqiu Liu, Carsten Dachsbacher, Aaron Lefohn, and Marco Salvi. 2017. Spatiotemporal variance-guided filtering: real-time reconstruction for path-traced global illumination. In Proceedings of High Performance Graphics (HPG '17). Association for Computing Machinery, New York, NY, USA, Article 2, 1–12. https://doi.org/10.1145/3105762.3105770
